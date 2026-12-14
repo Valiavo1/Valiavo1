@@ -1,16 +1,9 @@
-# Hi, I'm Valiavo 👋
+![Profile views](https://komarev.com/ghpvc/?username=Valiavo1&color=blue)
 
-Software Engineer, Full Stack Developer and Agentic AI Lead, based in Madagascar and working remotely with teams in Canada and France.
+Hey there! 👋
 
-I build web applications, APIs and reliable backends, and I help teams adopt AI-assisted development with Claude Code.
+I'm Valiavo, a software engineer building web applications, APIs and backends for teams in Canada and France, from Madagascar.
 
-## Tech stack
+I care about code that is secure, tested and easy to evolve. Lately, I help teams make AI-assisted development a reliable part of their workflow, with clear conventions and guardrails.
 
-- **Backend:** Laravel, Node.js, Django REST, Go, Rust
-- **Frontend:** React, Next.js, Nuxt, TypeScript, Tailwind CSS
-- **Data:** MySQL, PostgreSQL, MongoDB, Redis
-- **AI:** Claude Code, MCP
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/valiavo-andriantsoa-6239b5274/)
+Thanks for dropping by! Have a great day :)
